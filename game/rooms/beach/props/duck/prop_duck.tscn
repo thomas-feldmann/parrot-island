@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://8ahirm0llbpn"]
+
+[ext_resource type="Script" path="res://game/rooms/beach/props/duck/prop_duck.gd" id="1_bi1pt"]
+
+[node name="Duck" type="Area2D" unique_id=6594855]
+script = ExtResource("1_bi1pt")
+script_name = "Duck"
+description = "Duck"
+cursor = 1
+interaction_polygon = PackedVector2Array()
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1195823364]
+texture_filter = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=154331495]
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=633348976]
+visible = false
+modulate = Color(1, 1, 0, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)
+
+[node name="ObstaclePolygon" type="NavigationObstacle2D" parent="." unique_id=1251843868]
+visible = false
+affect_navigation_mesh = true
+carve_navigation_mesh = true

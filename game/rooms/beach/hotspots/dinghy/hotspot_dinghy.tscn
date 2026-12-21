@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cjabd43ppwth7"]
+
+[ext_resource type="Script" path="res://game/rooms/beach/hotspots/dinghy/hotspot_dinghy.gd" id="1_q56jh"]
+
+[node name="Dinghy" type="Area2D" unique_id=2063593056]
+script = ExtResource("1_q56jh")
+script_name = "Dinghy"
+description = "Dinghy"
+cursor = 1
+interaction_polygon = PackedVector2Array(40, 450, 160, 450, 670, 630, 530, 835, 170, 780, 50, 660)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=315281121]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

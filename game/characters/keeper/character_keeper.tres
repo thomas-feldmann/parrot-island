@@ -1,0 +1,9 @@
+[gd_resource type="Resource" format=3 uid="uid://dv8geg22ba4xe"]
+
+[ext_resource type="Script" path="res://game/characters/keeper/character_keeper_state.gd" id="1_x2d6t"]
+
+[resource]
+resource_name = "Keeper"
+script = ExtResource("1_x2d6t")
+script_name = "Keeper"
+scene = "res://game/characters/keeper/character_keeper.tscn"

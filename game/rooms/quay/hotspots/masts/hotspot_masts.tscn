@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bedkjvmeqbwpa"]
+
+[ext_resource type="Script" path="res://game/rooms/quay/hotspots/masts/hotspot_masts.gd" id="1_k4a7s"]
+
+[node name="Masts" type="Area2D" unique_id=1029485064]
+script = ExtResource("1_k4a7s")
+script_name = "Masts"
+description = "Masts"
+cursor = 1
+interaction_polygon = PackedVector2Array(0, 330, 80, 330, 80, 640, 0, 640)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=871298062]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

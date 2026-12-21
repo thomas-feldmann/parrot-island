@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://b1qmvujnc1va1"]
+
+[ext_resource type="Script" path="res://game/rooms/quay/hotspots/hut_path/hotspot_hut_path.gd" id="1_jojtc"]
+
+[node name="HutPath" type="Area2D" unique_id=906477150]
+script = ExtResource("1_jojtc")
+script_name = "HutPath"
+description = "Hut Path"
+cursor = 1
+interaction_polygon = PackedVector2Array(0, 660, 70, 660, 70, 900, 0, 900)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=14872023]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

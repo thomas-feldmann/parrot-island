@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dn6y1xvv16evl"]
+
+[ext_resource type="Script" path="res://game/rooms/bakery/hotspots/bread_rack/hotspot_bread_rack.gd" id="1_ak51u"]
+
+[node name="BreadRack" type="Area2D" unique_id=1751895399]
+script = ExtResource("1_ak51u")
+script_name = "BreadRack"
+description = "Bread Rack"
+cursor = 1
+interaction_polygon = PackedVector2Array(755, 210, 1045, 210, 1045, 470, 755, 470)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=313516926]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

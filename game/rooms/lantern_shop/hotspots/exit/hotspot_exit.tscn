@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://b0kvtq861go0j"]
+
+[ext_resource type="Script" path="res://game/rooms/lantern_shop/hotspots/exit/hotspot_exit.gd" id="1_131hl"]
+
+[node name="Exit" type="Area2D" unique_id=2147051309]
+script = ExtResource("1_131hl")
+script_name = "Exit"
+description = "Exit"
+cursor = 1
+interaction_polygon = PackedVector2Array(40, 120, 380, 200, 380, 690, 40, 770)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=1434351279]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

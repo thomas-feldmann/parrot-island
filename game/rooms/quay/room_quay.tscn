@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://dnhstumejhwvv"]
+
+[ext_resource type="Script" path="res://game/rooms/quay/room_quay.gd" id="1_ycm0l"]
+[ext_resource type="PackedScene" uid="uid://chk1g06gad8xl" path="res://game/rooms/quay/walkable_areas/floor/walkable_area_floor.tscn" id="2_snhqs"]
+[ext_resource type="PackedScene" uid="uid://borv462ftulk5" path="res://game/rooms/quay/props/background/prop_background.tscn" id="3_bbuu1"]
+[ext_resource type="Texture2D" uid="uid://3q1itt5i5wcq" path="res://bilder/laternenkai.png" id="4_gxa6e"]
+[ext_resource type="PackedScene" uid="uid://d2tpn3xjxs6h0" path="res://game/rooms/quay/hotspots/chandlery_door/hotspot_chandlery_door.tscn" id="5_6wne2"]
+[ext_resource type="PackedScene" uid="uid://byobf44dk5kfp" path="res://game/rooms/quay/hotspots/map_shop_door/hotspot_map_shop_door.tscn" id="6_xggma"]
+[ext_resource type="PackedScene" uid="uid://dxiupw26pmjbk" path="res://game/rooms/quay/hotspots/bakery_door/hotspot_bakery_door.tscn" id="7_xtepv"]
+[ext_resource type="PackedScene" uid="uid://b08dfl4w12ra1" path="res://game/rooms/quay/hotspots/lantern_door/hotspot_lantern_door.tscn" id="8_b8h27"]
+[ext_resource type="PackedScene" uid="uid://b1qmvujnc1va1" path="res://game/rooms/quay/hotspots/hut_path/hotspot_hut_path.tscn" id="9_enhd8"]
+[ext_resource type="PackedScene" uid="uid://bedkjvmeqbwpa" path="res://game/rooms/quay/hotspots/masts/hotspot_masts.tscn" id="10_rpcci"]
+[ext_resource type="PackedScene" uid="uid://c5b4rskd2skss" path="res://game/rooms/quay/hotspots/cargo_net/hotspot_cargo_net.tscn" id="11_pgxws"]
+[ext_resource type="PackedScene" uid="uid://bwv15i4ruq313" path="res://game/rooms/quay/hotspots/bakery_window/hotspot_bakery_window.tscn" id="12_ujicj"]
+
+[node name="RoomQuay" type="Node2D" unique_id=678780632]
+script = ExtResource("1_ycm0l")
+script_name = "Quay"
+width = 1920
+height = 1200
+
+[node name="WalkableAreas" type="Node2D" parent="." unique_id=1058181589]
+
+[node name="Floor" parent="WalkableAreas" unique_id=1762439867 instance=ExtResource("2_snhqs")]
+interaction_polygon = Array[PackedVector2Array]([PackedVector2Array(20, 755, 1900, 755, 1900, 890, 20, 890)])
+
+[node name="Props" type="Node2D" parent="." unique_id=1356460105]
+
+[node name="Background" parent="Props" unique_id=600676236 instance=ExtResource("3_bbuu1")]
+position = Vector2(960, 450)
+texture = ExtResource("4_gxa6e")
+
+[node name="Hotspots" type="Node2D" parent="." unique_id=588114747]
+
+[node name="ChandleryDoor" parent="Hotspots" unique_id=1031860379 instance=ExtResource("5_6wne2")]
+description = "Ship Chandlery"
+walk_to_point = Vector2(290, 762)
+look_at_point = Vector2(290, 512.5)
+
+[node name="MapShopDoor" parent="Hotspots" unique_id=85057542 instance=ExtResource("6_xggma")]
+description = "Map Shop"
+walk_to_point = Vector2(715, 762)
+look_at_point = Vector2(715, 512.5)
+
+[node name="BakeryDoor" parent="Hotspots" unique_id=983678460 instance=ExtResource("7_xtepv")]
+description = "Quay Bakery"
+walk_to_point = Vector2(1157, 762)
+look_at_point = Vector2(1160, 512.5)
+
+[node name="LanternDoor" parent="Hotspots" unique_id=1735565117 instance=ExtResource("8_b8h27")]
+description = "Lantern Workshop"
+walk_to_point = Vector2(1622, 762)
+look_at_point = Vector2(1620, 512.5)
+
+[node name="HutPath" parent="Hotspots" unique_id=906477150 instance=ExtResource("9_enhd8")]
+description = "Path to the watch hut"
+walk_to_point = Vector2(60, 830)
+look_at_point = Vector2(35, 780)
+
+[node name="Masts" parent="Hotspots" unique_id=1029485064 instance=ExtResource("10_rpcci")]
+description = "Harbor masts"
+walk_to_point = Vector2(90, 800)
+look_at_point = Vector2(40, 485)
+
+[node name="CargoNet" parent="Hotspots" unique_id=150094714 instance=ExtResource("11_pgxws")]
+description = "Cargo net"
+walk_to_point = Vector2(530, 790)
+look_at_point = Vector2(530, 415)
+
+[node name="BakeryWindow" parent="Hotspots" unique_id=1703394006 instance=ExtResource("12_ujicj")]
+description = "Bakery window"
+walk_to_point = Vector2(1350, 790)
+look_at_point = Vector2(1350, 500)
+
+[node name="Regions" type="Node2D" parent="." unique_id=429608142]
+
+[node name="Markers" type="Node2D" parent="." unique_id=1549727231]
+
+[node name="Characters" type="Node2D" parent="." unique_id=1960869453]

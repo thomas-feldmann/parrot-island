@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dl8m4kiky47df"]
+
+[ext_resource type="Script" path="res://game/rooms/lantern_shop/hotspots/hanging_lantern/hotspot_hanging_lantern.gd" id="1_tymg3"]
+
+[node name="HangingLantern" type="Area2D" unique_id=117649861]
+script = ExtResource("1_tymg3")
+script_name = "HangingLantern"
+description = "Hanging Lantern"
+cursor = 1
+interaction_polygon = PackedVector2Array(1065, 60, 1175, 60, 1175, 285, 1065, 285)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=3129198]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

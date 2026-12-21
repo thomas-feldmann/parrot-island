@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://b08dfl4w12ra1"]
+
+[ext_resource type="Script" path="res://game/rooms/quay/hotspots/lantern_door/hotspot_lantern_door.gd" id="1_n0xc2"]
+
+[node name="LanternDoor" type="Area2D" unique_id=1735565117]
+script = ExtResource("1_n0xc2")
+script_name = "LanternDoor"
+description = "Lantern Door"
+cursor = 1
+interaction_polygon = PackedVector2Array(1560, 290, 1680, 290, 1680, 735, 1560, 735)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=405700205]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://ct01x2nmnbcho"]
+
+[ext_resource type="Script" path="res://game/rooms/map_shop/hotspots/chart_table/hotspot_chart_table.gd" id="1_y3n18"]
+
+[node name="ChartTable" type="Area2D" unique_id=179697229]
+script = ExtResource("1_y3n18")
+script_name = "ChartTable"
+description = "Chart Table"
+cursor = 1
+interaction_polygon = PackedVector2Array(1390, 330, 1790, 350, 1700, 690, 1260, 690, 1260, 480)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=2009429244]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

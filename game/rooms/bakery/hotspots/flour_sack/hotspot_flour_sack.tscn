@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://ckf7ce6ep1o0x"]
+
+[ext_resource type="Script" path="res://game/rooms/bakery/hotspots/flour_sack/hotspot_flour_sack.gd" id="1_30lvt"]
+
+[node name="FlourSack" type="Area2D" unique_id=196290361]
+script = ExtResource("1_30lvt")
+script_name = "FlourSack"
+description = "Flour Sack"
+cursor = 1
+interaction_polygon = PackedVector2Array(620, 350, 745, 350, 745, 455, 620, 455)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=1733718844]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

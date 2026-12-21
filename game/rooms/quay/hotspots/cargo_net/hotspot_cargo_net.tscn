@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://c5b4rskd2skss"]
+
+[ext_resource type="Script" path="res://game/rooms/quay/hotspots/cargo_net/hotspot_cargo_net.gd" id="1_2577u"]
+
+[node name="CargoNet" type="Area2D" unique_id=150094714]
+script = ExtResource("1_2577u")
+script_name = "CargoNet"
+description = "Cargo Net"
+cursor = 1
+interaction_polygon = PackedVector2Array(470, 240, 590, 240, 590, 590, 470, 590)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=1986106238]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

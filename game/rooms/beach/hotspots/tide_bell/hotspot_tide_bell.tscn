@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bqnrpj11u43ix"]
+
+[ext_resource type="Script" path="res://game/rooms/beach/hotspots/tide_bell/hotspot_tide_bell.gd" id="1_jmv6i"]
+
+[node name="TideBell" type="Area2D" unique_id=59245960]
+script = ExtResource("1_jmv6i")
+script_name = "TideBell"
+description = "Tide Bell"
+cursor = 1
+interaction_polygon = PackedVector2Array(870, 30, 1070, 30, 1070, 750, 870, 750)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=710301675]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

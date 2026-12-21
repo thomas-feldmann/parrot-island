@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://des5akwqospw8"]
+
+[ext_resource type="Script" path="res://game/rooms/lantern_shop/room_lantern_shop.gd" id="1_if4dd"]
+[ext_resource type="PackedScene" uid="uid://dxo6c8gvf1vse" path="res://game/rooms/lantern_shop/walkable_areas/floor/walkable_area_floor.tscn" id="2_3uowl"]
+[ext_resource type="PackedScene" uid="uid://dcbof0syd3xry" path="res://game/rooms/lantern_shop/props/background/prop_background.tscn" id="3_6d48d"]
+[ext_resource type="Texture2D" uid="uid://b6ax6rwgsth7m" path="res://bilder/laternenwerkstatt.png" id="4_h3erj"]
+[ext_resource type="PackedScene" uid="uid://b0kvtq861go0j" path="res://game/rooms/lantern_shop/hotspots/exit/hotspot_exit.tscn" id="5_noxi3"]
+[ext_resource type="PackedScene" uid="uid://cdpt3noe6ecvx" path="res://game/rooms/lantern_shop/hotspots/signal_lantern/hotspot_signal_lantern.tscn" id="6_wuwg3"]
+[ext_resource type="PackedScene" uid="uid://b4bovlundgsw7" path="res://game/rooms/lantern_shop/hotspots/glass_globes/hotspot_glass_globes.tscn" id="7_t4ed2"]
+[ext_resource type="PackedScene" uid="uid://dl8m4kiky47df" path="res://game/rooms/lantern_shop/hotspots/hanging_lantern/hotspot_hanging_lantern.tscn" id="8_pjbsl"]
+[ext_resource type="PackedScene" uid="uid://srvbse105jwx" path="res://game/rooms/lantern_shop/hotspots/repair_tools/hotspot_repair_tools.tscn" id="9_0iwvi"]
+
+[node name="RoomLanternShop" type="Node2D" unique_id=970143655]
+script = ExtResource("1_if4dd")
+script_name = "LanternShop"
+width = 1920
+height = 1200
+
+[node name="WalkableAreas" type="Node2D" parent="." unique_id=1998341608]
+
+[node name="Floor" parent="WalkableAreas" unique_id=1939642313 instance=ExtResource("2_3uowl")]
+interaction_polygon = Array[PackedVector2Array]([PackedVector2Array(200, 755, 1880, 735, 1880, 890, 60, 890)])
+
+[node name="Props" type="Node2D" parent="." unique_id=1262214493]
+
+[node name="Background" parent="Props" unique_id=2016738296 instance=ExtResource("3_6d48d")]
+position = Vector2(960, 450)
+texture = ExtResource("4_h3erj")
+
+[node name="Hotspots" type="Node2D" parent="." unique_id=1363062197]
+
+[node name="Exit" parent="Hotspots" unique_id=2147051309 instance=ExtResource("5_noxi3")]
+description = "Back to Lantern Quay"
+walk_to_point = Vector2(260, 785)
+look_at_point = Vector2(210, 445)
+
+[node name="SignalLantern" parent="Hotspots" unique_id=1474728882 instance=ExtResource("6_wuwg3")]
+description = "Signal lantern"
+walk_to_point = Vector2(1190, 775)
+look_at_point = Vector2(1205, 385)
+
+[node name="GlassGlobes" parent="Hotspots" unique_id=179054024 instance=ExtResource("7_t4ed2")]
+description = "Glass globes"
+walk_to_point = Vector2(1740, 775)
+look_at_point = Vector2(1760, 580)
+
+[node name="HangingLantern" parent="Hotspots" unique_id=117649861 instance=ExtResource("8_pjbsl")]
+description = "Hanging lantern"
+walk_to_point = Vector2(1090, 775)
+look_at_point = Vector2(1120, 172.5)
+
+[node name="RepairTools" parent="Hotspots" unique_id=848678836 instance=ExtResource("9_0iwvi")]
+description = "Repair tools"
+walk_to_point = Vector2(1370, 775)
+look_at_point = Vector2(1335, 255)
+
+[node name="Regions" type="Node2D" parent="." unique_id=494329228]
+
+[node name="Markers" type="Node2D" parent="." unique_id=266094999]
+
+[node name="Characters" type="Node2D" parent="." unique_id=229888213]

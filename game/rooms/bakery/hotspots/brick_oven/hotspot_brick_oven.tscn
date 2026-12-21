@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://n8pqyyw2adaj"]
+
+[ext_resource type="Script" path="res://game/rooms/bakery/hotspots/brick_oven/hotspot_brick_oven.gd" id="1_k1ish"]
+
+[node name="BrickOven" type="Area2D" unique_id=1242227970]
+script = ExtResource("1_k1ish")
+script_name = "BrickOven"
+description = "Brick Oven"
+cursor = 1
+interaction_polygon = PackedVector2Array(1240, 380, 1300, 200, 1450, 120, 1600, 200, 1650, 380)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=865608065]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

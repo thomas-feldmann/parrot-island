@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bd2yq4xn754ke"]
+
+[ext_resource type="Script" path="res://game/rooms/chandlery/hotspots/rope_spool/hotspot_rope_spool.gd" id="1_s6sh4"]
+
+[node name="RopeSpool" type="Area2D" unique_id=1602924274]
+script = ExtResource("1_s6sh4")
+script_name = "RopeSpool"
+description = "Rope Spool"
+cursor = 1
+interaction_polygon = PackedVector2Array(1245, 345, 1440, 345, 1440, 440, 1245, 440)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=1193810820]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://beafjilf54wb7"]
+
+[ext_resource type="PackedScene" uid="uid://dne8k67tn8m3x" path="res://game/gui/components/system_text/system_text.tscn" id="1_dxxyb"]
+[ext_resource type="Theme" uid="uid://7rct6dmg1jv0" path="res://game/gui/resources/gui_theme.tres" id="2_jqv54"]
+
+[node name="SystemTextHighRes" instance=ExtResource("1_dxxyb")]
+theme = ExtResource("2_jqv54")

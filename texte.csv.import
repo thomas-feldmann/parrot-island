@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://ctinnewurk4iv"
+
+[deps]
+
+files=["res://texte.en.translation", "res://texte.de.translation"]
+
+source_file="res://texte.csv"
+dest_files=["res://texte.en.translation", "res://texte.de.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

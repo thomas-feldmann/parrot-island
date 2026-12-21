@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://xmxvg47q66vj"]
+
+[ext_resource type="Script" path="res://game/rooms/map_shop/walkable_areas/floor/walkable_area_floor.gd" id="1_l7lld"]
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_m6f7b"]
+outlines = Array[PackedVector2Array]([PackedVector2Array(-10, -10, 10, -10, 10, 10, -10, 10)])
+agent_radius = 0.0
+
+[node name="Floor" type="Node2D" unique_id=2095701299]
+script = ExtResource("1_l7lld")
+script_name = "Floor"
+description = "Floor"
+
+[node name="Perimeter" type="NavigationRegion2D" parent="." unique_id=1546456630]
+modulate = Color(0, 1, 0, 1)
+navigation_polygon = SubResource("NavigationPolygon_m6f7b")

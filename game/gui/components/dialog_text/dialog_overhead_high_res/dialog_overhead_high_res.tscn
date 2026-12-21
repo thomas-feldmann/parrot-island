@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://hfpo3t3txa1t"]
+
+[ext_resource type="PackedScene" uid="uid://k5uspd0ilrjb" path="res://game/gui/components/dialog_text/dialog_overhead/dialog_overhead.tscn" id="1_gbftt"]
+[ext_resource type="Theme" uid="uid://7rct6dmg1jv0" path="res://game/gui/resources/gui_theme.tres" id="2_npu58"]
+[ext_resource type="Texture2D" uid="uid://d3d2i257w1gvm" path="res://game/gui/components/dialog_text/images/ico_continue_high_res.svg" id="3_tk8u0"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_text"]
+bg_color = Color(0.043, 0.067, 0.137, 0.78)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+expand_margin_left = 18.0
+expand_margin_top = 8.0
+expand_margin_right = 18.0
+expand_margin_bottom = 10.0
+
+[node name="DialogOverheadHighRes" instance=ExtResource("1_gbftt")]
+theme = ExtResource("2_npu58")
+wrap_width = 800.0
+limit_margin = 32.0
+
+[node name="RichTextLabel" parent="." index="0"]
+theme_override_styles/normal = SubResource("StyleBoxFlat_text")
+custom_minimum_size = Vector2(64, 28)
+offset_right = 800.0
+offset_bottom = 28.0
+
+[node name="ContinueIcon" parent="RichTextLabel" index="1"]
+texture_filter = 0
+offset_right = 42.0
+offset_bottom = 50.0
+texture_progress = ExtResource("3_tk8u0")

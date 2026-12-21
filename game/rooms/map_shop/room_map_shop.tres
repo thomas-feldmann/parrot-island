@@ -1,0 +1,9 @@
+[gd_resource type="Resource" format=3 uid="uid://ouvyifj8u6qh"]
+
+[ext_resource type="Script" path="res://game/rooms/map_shop/room_map_shop_state.gd" id="1_y1swx"]
+
+[resource]
+resource_name = "MapShop"
+script = ExtResource("1_y1swx")
+script_name = "MapShop"
+scene = "res://game/rooms/map_shop/room_map_shop.tscn"

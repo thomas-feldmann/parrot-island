@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://ch3wsvppf02l3"]
+
+[ext_resource type="Texture2D" uid="uid://bwwyblhsdfs0r" path="res://bilder/messingstift.png" id="1_kvfxk"]
+[ext_resource type="Script" path="res://game/inventory_items/brass_pin/inventory_item_brass_pin.gd" id="1_xs4pd"]
+
+[node name="ItemBrassPin" type="TextureRect" unique_id=1688201878]
+texture_filter = 1
+size_flags_horizontal = 3
+size_flags_vertical = 4
+mouse_filter = 0
+texture = ExtResource("1_kvfxk")
+stretch_mode = 5
+script = ExtResource("1_xs4pd")
+script_name = "BrassPin"
+description = "Brass pin"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1461522958]

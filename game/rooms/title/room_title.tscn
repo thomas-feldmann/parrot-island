@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://clcplmkvu2e3d"]
+
+[ext_resource type="Script" path="res://game/rooms/title/room_title.gd" id="1_fby0j"]
+[ext_resource type="PackedScene" uid="uid://cc4uppm4hgx0n" path="res://game/rooms/title/props/background/prop_background.tscn" id="2_6234c"]
+[ext_resource type="Texture2D" uid="uid://c8pf3ksmxwwdr" path="res://bilder/strand.png" id="3_8k04p"]
+
+[node name="RoomTitle" type="Node2D" unique_id=1218141802]
+script = ExtResource("1_fby0j")
+script_name = "Title"
+has_player = false
+hide_gui = true
+width = 1920
+height = 1200
+
+[node name="WalkableAreas" type="Node2D" parent="." unique_id=1621561155]
+
+[node name="Props" type="Node2D" parent="." unique_id=554561156]
+
+[node name="Background" parent="Props" unique_id=1194929824 instance=ExtResource("2_6234c")]
+position = Vector2(960, 450)
+texture = ExtResource("3_8k04p")
+
+[node name="Hotspots" type="Node2D" parent="." unique_id=1044986986]
+
+[node name="Regions" type="Node2D" parent="." unique_id=1159494552]
+
+[node name="Markers" type="Node2D" parent="." unique_id=973217574]
+
+[node name="Characters" type="Node2D" parent="." unique_id=1998383792]

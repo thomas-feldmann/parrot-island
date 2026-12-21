@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://b4bovlundgsw7"]
+
+[ext_resource type="Script" path="res://game/rooms/lantern_shop/hotspots/glass_globes/hotspot_glass_globes.gd" id="1_a52jt"]
+
+[node name="GlassGlobes" type="Area2D" unique_id=179054024]
+script = ExtResource("1_a52jt")
+script_name = "GlassGlobes"
+description = "Glass Globes"
+cursor = 1
+interaction_polygon = PackedVector2Array(1670, 490, 1850, 490, 1850, 670, 1670, 670)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=168219461]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

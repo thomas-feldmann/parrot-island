@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://d2tpn3xjxs6h0"]
+
+[ext_resource type="Script" path="res://game/rooms/quay/hotspots/chandlery_door/hotspot_chandlery_door.gd" id="1_78k4h"]
+
+[node name="ChandleryDoor" type="Area2D" unique_id=1031860379]
+script = ExtResource("1_78k4h")
+script_name = "ChandleryDoor"
+description = "Chandlery Door"
+cursor = 1
+interaction_polygon = PackedVector2Array(225, 290, 355, 290, 355, 735, 225, 735)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=966729012]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

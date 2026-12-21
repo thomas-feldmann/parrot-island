@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dnyfxnry47scg"]
+
+[ext_resource type="Script" path="res://game/rooms/map_shop/hotspots/chart_drawers/hotspot_chart_drawers.gd" id="1_a80c6"]
+
+[node name="ChartDrawers" type="Area2D" unique_id=1918642582]
+script = ExtResource("1_a80c6")
+script_name = "ChartDrawers"
+description = "Chart Drawers"
+cursor = 1
+interaction_polygon = PackedVector2Array(385, 390, 715, 390, 715, 690, 385, 690)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=617137427]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

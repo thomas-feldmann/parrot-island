@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bs0b56v72dog"]
+
+[ext_resource type="Script" path="res://game/rooms/chandlery/hotspots/exit/hotspot_exit.gd" id="1_axmsp"]
+
+[node name="Exit" type="Area2D" unique_id=1653523712]
+script = ExtResource("1_axmsp")
+script_name = "Exit"
+description = "Exit"
+cursor = 1
+interaction_polygon = PackedVector2Array(40, 90, 330, 140, 330, 690, 40, 745)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=1066406939]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

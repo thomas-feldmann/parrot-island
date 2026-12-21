@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://pecjxt6v382d"]
+
+[ext_resource type="Script" path="res://game/rooms/beach/room_beach.gd" id="1_257av"]
+[ext_resource type="PackedScene" uid="uid://b7a2hk2dhc5nv" path="res://game/rooms/beach/walkable_areas/floor/walkable_area_floor.tscn" id="2_5ls8x"]
+[ext_resource type="PackedScene" uid="uid://dhx0r382853qh" path="res://game/rooms/beach/props/background/prop_background.tscn" id="3_2pbhn"]
+[ext_resource type="Texture2D" uid="uid://c8pf3ksmxwwdr" path="res://bilder/strand.png" id="4_eydxg"]
+[ext_resource type="PackedScene" uid="uid://8ahirm0llbpn" path="res://game/rooms/beach/props/duck/prop_duck.tscn" id="5_ues55"]
+[ext_resource type="Texture2D" uid="uid://gpa24bhrw53j" path="res://bilder/ente.png" id="6_f2n4c"]
+[ext_resource type="PackedScene" uid="uid://cjabd43ppwth7" path="res://game/rooms/beach/hotspots/dinghy/hotspot_dinghy.tscn" id="7_58x7h"]
+[ext_resource type="PackedScene" uid="uid://bqnrpj11u43ix" path="res://game/rooms/beach/hotspots/tide_bell/hotspot_tide_bell.tscn" id="8_11vvy"]
+[ext_resource type="PackedScene" uid="uid://b7tve7hn1dcos" path="res://game/rooms/beach/hotspots/rope_nest/hotspot_rope_nest.tscn" id="9_sa4p5"]
+[ext_resource type="PackedScene" uid="uid://cq3bffqnm0i6m" path="res://game/rooms/beach/hotspots/watch_hut/hotspot_watch_hut.tscn" id="10_x6dpu"]
+
+[node name="RoomBeach" type="Node2D" unique_id=565114928]
+script = ExtResource("1_257av")
+script_name = "Beach"
+width = 1920
+height = 1200
+
+[node name="WalkableAreas" type="Node2D" parent="." unique_id=828254016]
+
+[node name="Floor" parent="WalkableAreas" unique_id=143181175 instance=ExtResource("2_5ls8x")]
+interaction_polygon = Array[PackedVector2Array]([PackedVector2Array(180, 850, 660, 825, 760, 775, 1090, 800, 1440, 800, 1500, 640, 1600, 610, 1660, 610, 1700, 760, 1740, 885, 180, 885)])
+
+[node name="Props" type="Node2D" parent="." unique_id=1907644374]
+
+[node name="Background" parent="Props" unique_id=1915545256 instance=ExtResource("3_2pbhn")]
+position = Vector2(960, 450)
+texture = ExtResource("4_eydxg")
+
+[node name="Duck" parent="Props" unique_id=6594855 instance=ExtResource("5_ues55")]
+position = Vector2(1245, 655)
+texture = ExtResource("6_f2n4c")
+description = "Beach duck"
+walk_to_point = Vector2(-160, 160)
+interaction_polygon = PackedVector2Array(-65, -47, 65, -47, 65, 47, -65, 47)
+
+[node name="Hotspots" type="Node2D" parent="." unique_id=546384170]
+
+[node name="Dinghy" parent="Hotspots" unique_id=2063593056 instance=ExtResource("7_58x7h")]
+description = "Stranded dinghy"
+walk_to_point = Vector2(690, 838)
+look_at_point = Vector2(270.00003, 634.1667)
+
+[node name="TideBell" parent="Hotspots" unique_id=59245960 instance=ExtResource("8_11vvy")]
+description = "Tide bell"
+walk_to_point = Vector2(985, 812)
+look_at_point = Vector2(970, 390)
+
+[node name="RopeNest" parent="Hotspots" unique_id=209599284 instance=ExtResource("9_sa4p5")]
+description = "Rope nest"
+walk_to_point = Vector2(1240, 840)
+look_at_point = Vector2(1240, 730)
+
+[node name="WatchHut" parent="Hotspots" unique_id=1126262717 instance=ExtResource("10_x6dpu")]
+description = "Watch hut"
+walk_to_point = Vector2(1620, 630)
+look_at_point = Vector2(1598.3333, 353.33334)
+
+[node name="Regions" type="Node2D" parent="." unique_id=463321599]
+
+[node name="Markers" type="Node2D" parent="." unique_id=2010214607]
+
+[node name="Characters" type="Node2D" parent="." unique_id=2013854082]

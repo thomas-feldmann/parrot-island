@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://cl05qkyc2501b"]
+
+[ext_resource type="Script" path="res://game/rooms/map_shop/room_map_shop.gd" id="1_dpe13"]
+[ext_resource type="PackedScene" uid="uid://xmxvg47q66vj" path="res://game/rooms/map_shop/walkable_areas/floor/walkable_area_floor.tscn" id="2_lkry8"]
+[ext_resource type="PackedScene" uid="uid://b6anwpbjf3hnv" path="res://game/rooms/map_shop/props/background/prop_background.tscn" id="3_5c66o"]
+[ext_resource type="Texture2D" uid="uid://bejc7okbdo63i" path="res://bilder/kartenladen.png" id="4_5pe4e"]
+[ext_resource type="PackedScene" uid="uid://b53celdk8m1i8" path="res://game/rooms/map_shop/hotspots/exit/hotspot_exit.tscn" id="5_q3nvk"]
+[ext_resource type="PackedScene" uid="uid://ct01x2nmnbcho" path="res://game/rooms/map_shop/hotspots/chart_table/hotspot_chart_table.tscn" id="6_n02ft"]
+[ext_resource type="PackedScene" uid="uid://bcp2500jlxvcl" path="res://game/rooms/map_shop/hotspots/wall_chart/hotspot_wall_chart.tscn" id="7_ynhhp"]
+[ext_resource type="PackedScene" uid="uid://dnyfxnry47scg" path="res://game/rooms/map_shop/hotspots/chart_drawers/hotspot_chart_drawers.tscn" id="8_d328o"]
+[ext_resource type="PackedScene" uid="uid://cp1sk8oegbl5v" path="res://game/rooms/map_shop/hotspots/globe/hotspot_globe.tscn" id="9_vohja"]
+
+[node name="RoomMapShop" type="Node2D" unique_id=812372687]
+script = ExtResource("1_dpe13")
+script_name = "MapShop"
+width = 1920
+height = 1200
+
+[node name="WalkableAreas" type="Node2D" parent="." unique_id=2122643824]
+
+[node name="Floor" parent="WalkableAreas" unique_id=2095701299 instance=ExtResource("2_lkry8")]
+interaction_polygon = Array[PackedVector2Array]([PackedVector2Array(200, 740, 1880, 725, 1880, 890, 60, 890)])
+
+[node name="Props" type="Node2D" parent="." unique_id=497524026]
+
+[node name="Background" parent="Props" unique_id=1045587635 instance=ExtResource("3_5c66o")]
+position = Vector2(960, 450)
+texture = ExtResource("4_5pe4e")
+
+[node name="Hotspots" type="Node2D" parent="." unique_id=566025109]
+
+[node name="Exit" parent="Hotspots" unique_id=2072283866 instance=ExtResource("5_q3nvk")]
+description = "Back to Lantern Quay"
+walk_to_point = Vector2(230, 765)
+look_at_point = Vector2(175, 422.5)
+
+[node name="ChartTable" parent="Hotspots" unique_id=179697229 instance=ExtResource("6_n02ft")]
+description = "Chart table"
+walk_to_point = Vector2(1450, 770)
+look_at_point = Vector2(1480, 508)
+
+[node name="WallChart" parent="Hotspots" unique_id=414876764 instance=ExtResource("7_ynhhp")]
+description = "Wall chart"
+walk_to_point = Vector2(1150, 770)
+look_at_point = Vector2(1155, 245)
+
+[node name="ChartDrawers" parent="Hotspots" unique_id=1918642582 instance=ExtResource("8_d328o")]
+description = "Chart drawers"
+walk_to_point = Vector2(560, 775)
+look_at_point = Vector2(550, 540)
+
+[node name="Globe" parent="Hotspots" unique_id=1982078682 instance=ExtResource("9_vohja")]
+walk_to_point = Vector2(640, 775)
+look_at_point = Vector2(582.5, 317.5)
+
+[node name="Regions" type="Node2D" parent="." unique_id=811523413]
+
+[node name="Markers" type="Node2D" parent="." unique_id=1304896708]
+
+[node name="Characters" type="Node2D" parent="." unique_id=50461743]

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://b3nmv7vbpx80n"]
+
+[ext_resource type="Script" path="res://game/rooms/hut/hotspots/cubby/hotspot_cubby.gd" id="1_t7dvb"]
+
+[node name="Cubby" type="Area2D" unique_id=504736226]
+script = ExtResource("1_t7dvb")
+script_name = "Cubby"
+description = "Cubby"
+cursor = 1
+interaction_polygon = PackedVector2Array(1350, 30, 1890, 30, 1890, 540, 1350, 540)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=483878337]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

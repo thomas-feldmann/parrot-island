@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://b7tve7hn1dcos"]
+
+[ext_resource type="Script" path="res://game/rooms/beach/hotspots/rope_nest/hotspot_rope_nest.gd" id="1_h6x0t"]
+
+[node name="RopeNest" type="Area2D" unique_id=209599284]
+script = ExtResource("1_h6x0t")
+script_name = "RopeNest"
+description = "Rope Nest"
+cursor = 1
+interaction_polygon = PackedVector2Array(1110, 660, 1370, 660, 1370, 800, 1110, 800)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=360250984]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

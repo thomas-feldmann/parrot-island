@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bmb60lkf7tvi"]
+
+[ext_resource type="Script" path="res://game/rooms/hut/hotspots/beach_door/hotspot_beach_door.gd" id="1_aii8a"]
+
+[node name="BeachDoor" type="Area2D" unique_id=1576895796]
+script = ExtResource("1_aii8a")
+script_name = "BeachDoor"
+description = "Beach Door"
+cursor = 1
+interaction_polygon = PackedVector2Array(60, 160, 260, 100, 440, 180, 440, 750, 60, 760)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=1575405509]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

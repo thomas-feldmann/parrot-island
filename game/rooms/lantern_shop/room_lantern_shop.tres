@@ -1,0 +1,9 @@
+[gd_resource type="Resource" format=3 uid="uid://cqb4hovb57cey"]
+
+[ext_resource type="Script" path="res://game/rooms/lantern_shop/room_lantern_shop_state.gd" id="1_je8q0"]
+
+[resource]
+resource_name = "LanternShop"
+script = ExtResource("1_je8q0")
+script_name = "LanternShop"
+scene = "res://game/rooms/lantern_shop/room_lantern_shop.tscn"

@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://bq8mqmbqrjc1l"]
+
+[ext_resource type="Script" path="res://game/rooms/chandlery/room_chandlery.gd" id="1_llo53"]
+[ext_resource type="PackedScene" uid="uid://p6c16b0hq50u" path="res://game/rooms/chandlery/walkable_areas/floor/walkable_area_floor.tscn" id="2_31vvl"]
+[ext_resource type="PackedScene" uid="uid://p063uss5e1ft" path="res://game/rooms/chandlery/props/background/prop_background.tscn" id="3_2yky2"]
+[ext_resource type="Texture2D" uid="uid://dayn5nr0i4apt" path="res://bilder/schiffsausruester.png" id="4_l5p0h"]
+[ext_resource type="PackedScene" uid="uid://bs0b56v72dog" path="res://game/rooms/chandlery/hotspots/exit/hotspot_exit.tscn" id="5_ffr78"]
+[ext_resource type="PackedScene" uid="uid://bd2yq4xn754ke" path="res://game/rooms/chandlery/hotspots/rope_spool/hotspot_rope_spool.tscn" id="6_35dpd"]
+[ext_resource type="PackedScene" uid="uid://c7kbkr827k1e6" path="res://game/rooms/chandlery/hotspots/sailcloth/hotspot_sailcloth.tscn" id="7_x2fch"]
+[ext_resource type="PackedScene" uid="uid://d254ixl5ttdpf" path="res://game/rooms/chandlery/hotspots/brass_scales/hotspot_brass_scales.tscn" id="8_kcnp8"]
+[ext_resource type="PackedScene" uid="uid://dg4hmhjqhsj03" path="res://game/rooms/chandlery/hotspots/ship_crest/hotspot_ship_crest.tscn" id="9_p0fcu"]
+
+[node name="RoomChandlery" type="Node2D" unique_id=1669646742]
+script = ExtResource("1_llo53")
+script_name = "Chandlery"
+width = 1920
+height = 1200
+
+[node name="WalkableAreas" type="Node2D" parent="." unique_id=1974874227]
+
+[node name="Floor" parent="WalkableAreas" unique_id=947623563 instance=ExtResource("2_31vvl")]
+interaction_polygon = Array[PackedVector2Array]([PackedVector2Array(200, 745, 1880, 725, 1880, 890, 60, 890)])
+
+[node name="Props" type="Node2D" parent="." unique_id=1662635902]
+
+[node name="Background" parent="Props" unique_id=484379425 instance=ExtResource("3_2yky2")]
+position = Vector2(960, 450)
+texture = ExtResource("4_l5p0h")
+
+[node name="Hotspots" type="Node2D" parent="." unique_id=1004727522]
+
+[node name="Exit" parent="Hotspots" unique_id=1653523712 instance=ExtResource("5_ffr78")]
+description = "Back to Lantern Quay"
+walk_to_point = Vector2(230, 765)
+look_at_point = Vector2(185, 416.25)
+
+[node name="RopeSpool" parent="Hotspots" unique_id=1602924274 instance=ExtResource("6_35dpd")]
+description = "Spool of rope"
+walk_to_point = Vector2(1340, 760)
+look_at_point = Vector2(1342.5, 392.5)
+
+[node name="Sailcloth" parent="Hotspots" unique_id=1951943478 instance=ExtResource("7_x2fch")]
+walk_to_point = Vector2(610, 770)
+look_at_point = Vector2(607.5, 295)
+
+[node name="BrassScales" parent="Hotspots" unique_id=19932757 instance=ExtResource("8_kcnp8")]
+description = "Brass scales"
+walk_to_point = Vector2(1160, 770)
+look_at_point = Vector2(1307.5, 210)
+
+[node name="ShipCrest" parent="Hotspots" unique_id=1226444011 instance=ExtResource("9_p0fcu")]
+description = "Ship crest"
+walk_to_point = Vector2(1120, 775)
+look_at_point = Vector2(1160, 562.5)
+
+[node name="Regions" type="Node2D" parent="." unique_id=811321962]
+
+[node name="Markers" type="Node2D" parent="." unique_id=1954432117]
+
+[node name="Characters" type="Node2D" parent="." unique_id=96571718]

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://c7kbkr827k1e6"]
+
+[ext_resource type="Script" path="res://game/rooms/chandlery/hotspots/sailcloth/hotspot_sailcloth.gd" id="1_374i8"]
+
+[node name="Sailcloth" type="Area2D" unique_id=1951943478]
+script = ExtResource("1_374i8")
+script_name = "Sailcloth"
+description = "Sailcloth"
+cursor = 1
+interaction_polygon = PackedVector2Array(480, 240, 735, 240, 735, 350, 480, 350)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=915851340]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

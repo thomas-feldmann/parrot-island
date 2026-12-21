@@ -1,0 +1,9 @@
+[gd_resource type="Resource" format=3 uid="uid://d3f7my5o52ljd"]
+
+[ext_resource type="Script" path="res://game/inventory_items/channel_permit/inventory_item_channel_permit_state.gd" id="1_7x510"]
+
+[resource]
+resource_name = "ChannelPermit"
+script = ExtResource("1_7x510")
+script_name = "ChannelPermit"
+scene = "res://game/inventory_items/channel_permit/inventory_item_channel_permit.tscn"

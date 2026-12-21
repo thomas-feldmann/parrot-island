@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://d254ixl5ttdpf"]
+
+[ext_resource type="Script" path="res://game/rooms/chandlery/hotspots/brass_scales/hotspot_brass_scales.gd" id="1_ccr0r"]
+
+[node name="BrassScales" type="Area2D" unique_id=19932757]
+script = ExtResource("1_ccr0r")
+script_name = "BrassScales"
+description = "Brass Scales"
+cursor = 1
+interaction_polygon = PackedVector2Array(1190, 100, 1425, 100, 1425, 320, 1190, 320)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=164298622]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

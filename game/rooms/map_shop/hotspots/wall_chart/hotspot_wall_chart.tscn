@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bcp2500jlxvcl"]
+
+[ext_resource type="Script" path="res://game/rooms/map_shop/hotspots/wall_chart/hotspot_wall_chart.gd" id="1_ogknn"]
+
+[node name="WallChart" type="Area2D" unique_id=414876764]
+script = ExtResource("1_ogknn")
+script_name = "WallChart"
+description = "Wall Chart"
+cursor = 1
+interaction_polygon = PackedVector2Array(950, 120, 1360, 120, 1360, 370, 950, 370)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=278716267]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

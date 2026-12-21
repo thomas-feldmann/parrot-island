@@ -1,0 +1,208 @@
+keys,en,de
+The Secret of Parrot Island,The Secret of Parrot Island,Das Geheimnis der Papageieninsel
+The False Tide,The False Tide,Die falsche Flut
+New Game,New Game,Neues Spiel
+Continue,Continue,Fortsetzen
+Quit,Quit,Beenden
+Start over,Start over,Neu anfangen
+Cancel,Cancel,Abbrechen
+Start a new voyage? The old autosave will be kept in slot 2.,Start a new voyage? The old autosave will be kept in slot 2.,Neue Fahrt starten? Der alte Spielstand kommt auf Platz 2.
+Could not keep the old autosave.,Could not keep the old autosave.,Der alte Spielstand konnte nicht gesichert werden.
+The channel is open,The channel is open,Die Fahrrinne ist frei
+You found the way inland.,You found the way inland.,Du hast den Weg ins Inselinnere gefunden.
+Keep exploring,Keep exploring,Weiter erkunden
+To town,To town,Zur Stadt
+Lantern Quay,Lantern Quay,Laternenkai
+Ship Chandlery,Ship Chandlery,Schiffsausrüster
+Map Shop,Map Shop,Kartenladen
+Quay Bakery,Quay Bakery,Kaibäckerei
+Lantern Workshop,Lantern Workshop,Laternenwerkstatt
+Path to the watch hut,Path to the watch hut,Weg zur Wachhütte
+Back to Lantern Quay,Back to Lantern Quay,Zurück zum Laternenkai
+Spool of rope,Spool of rope,Seilspule
+Chart table,Chart table,Kartentisch
+Bread counter,Bread counter,Brottheke
+Signal lantern,Signal lantern,Signallaterne
+Try the shops on Lantern Quay. Someone must have seen the ship.,Try the shops on Lantern Quay. Someone must have seen the ship.,Frag in den Läden am Laternenkai. Jemand muss das Schiff gesehen haben.
+I can go through here.,I can go through here.,Hier kann ich durchgehen.
+I should just go through the door.,I should just go through the door.,Ich sollte einfach durch die Tür gehen.
+I'll leave that here.,I'll leave that here.,Das lasse ich hier.
+My ship's name is on the tag. Someone ordered a new towline.,My ship's name is on the tag. Someone ordered a new towline.,Auf dem Schild steht der Name meines Schiffs. Jemand hat eine neue Schleppleine bestellt.
+The marked route ends at a dry dock behind the quay.,The marked route ends at a dry dock behind the quay.,Die markierte Route endet an einem Trockendock hinter dem Kai.
+That bread smells better than anything we took to sea.,That bread smells better than anything we took to sea.,"Das Brot riecht besser als alles, was wir mit zur See genommen haben."
+The dock lanterns use two short flashes to signal low tide.,The dock lanterns use two short flashes to signal low tide.,Die Hafenlaternen melden Niedrigwasser mit zwei kurzen Lichtzeichen.
+Back to Game,Back to Game,Weiterspielen
+Language,Language,Sprache
+Graphics: High Resolution,Graphics: High Resolution,Grafik: Hochauflösend
+Graphics: Pixel Art,Graphics: Pixel Art,Grafik: Pixelgrafik
+Title menu,Title menu,Hauptmenü
+Menu [Esc],Menu [Esc],Menü [Esc]
+Walk to,Walk to,Gehe zu
+Look at,Look at,Sieh an
+Pick up,Pick up,Nimm
+Talk to,Talk to,Rede mit
+Open,Open,Öffne
+Use,Use,Benutze
+Give,Give,Gib
+Push,Push,Drücke
+Pull,Pull,Zieh
+Right click to look. Select an item to use it.,Right click to look. Select an item to use it.,Rechtsklick zum Ansehen. Gegenstand zum Benutzen anklicken.
+Use %s with %s,Use %s with %s,Benutze %s mit %s
+Ship biscuit,Ship biscuit,Zwieback
+Brass pin,Brass pin,Messingstift
+Rope loop,Rope loop,Seilschlinge
+Channel permit,Channel permit,Passierschein
+Stranded dinghy,Stranded dinghy,Gestrandetes Beiboot
+Tide bell,Tide bell,Gezeitenglocke
+Rope nest,Rope nest,Seilnest
+Beach duck,Beach duck,Strandente
+Watch hut,Watch hut,Wachhütte
+Beach door,Beach door,Tür zum Strand
+Watchman's desk,Watchman's desk,Tisch des Strandwarts
+Tide clock,Tide clock,Gezeitenuhr
+Dispatch cubby,Dispatch cubby,Postfächer
+Keeper,Keeper,Strandwart
+Duck,Duck,Ente
+I made land. The ship is taking a more leisurely approach.,I made land. The ship is taking a more leisurely approach.,Ich bin an Land. Mein Schiff lässt sich etwas mehr Zeit.
+Captain ashore! Breakfast still at sea!,Captain ashore! Breakfast still at sea!,Kapitänin an Land! Frühstück noch auf See!
+A watch hut. Maybe its keeper knows which channel leads inland.,A watch hut. Maybe its keeper knows which channel leads inland.,Eine Wachhütte. Vielleicht kennt der Strandwart die Fahrrinne ins Inselinnere.
+Skip intro [Esc],Skip intro [Esc],Intro überspringen [Esc]
+Welcome ashore. Try the dinghy.,Welcome ashore. Try the dinghy.,Willkommen an Land. Sieh im Beiboot nach.
+Permit! Show it to the keeper at the desk.,Permit! Show it to the keeper at the desk.,Passierschein! Zeig ihn dem Strandwart am Tisch.
+Low tide! Look in the dispatch cubby.,Low tide! Look in the dispatch cubby.,Ebbe! Sieh in den Postfächern nach.
+Pull the clock's hand down to low tide.,Pull the clock's hand down to low tide.,Zieh den Zeiger der Uhr auf Ebbe.
+The clock has a pin-shaped hole. Try the brass pin.,The clock has a pin-shaped hole. Try the brass pin.,Der Uhr fehlt ein Stift. Probier den Messingstift.
+Extend the bell rope with that loop.,Extend the bell rope with that loop.,Verlängere das Glockenseil mit der Schlinge.
+The duck left. Search the rope nest.,The duck left. Search the rope nest.,Die Ente ist weg. Such im Seilnest.
+The duck looks hungry. So do I.,The duck looks hungry. So do I.,Die Ente sieht hungrig aus. Genau wie ich.
+"Check the dinghy. You do pack biscuits, don't you?","Check the dinghy. You do pack biscuits, don't you?","Sieh im Beiboot nach. Du nimmst doch Zwieback mit, oder?"
+That's my dinghy. It looked larger while I was sinking.,That's my dinghy. It looked larger while I was sinking.,Mein Beiboot. Beim Untergehen sah es größer aus.
+The rope broke above my head. Even the bell has standards.,The rope broke above my head. Even the bell has standards.,Das Seil ist über meinem Kopf gerissen. Selbst die Glocke hat Ansprüche.
+It watches my pockets with the focus of a customs officer.,It watches my pockets with the focus of a customs officer.,Sie beobachtet meine Taschen mit dem Ernst einer Zollbeamtin.
+A loop of sound rope. The rest is elegantly useless.,A loop of sound rope. The rest is elegantly useless.,Eine Schlinge aus intaktem Seil. Der Rest ist elegant nutzlos.
+A duck has taken custody of the good rope.,A duck has taken custody of the good rope.,Eine Ente hat das brauchbare Seil in Verwahrung genommen.
+"A retired watch hut, judging by the working light.","A retired watch hut, judging by the working light.",Eine ausgediente Wachhütte. Die Lampe hat das Memo offenbar verpasst.
+The channel opens at low tide. Show me its permit and I'll show you the way.,The channel opens at low tide. Show me its permit and I'll show you the way.,"Bei Ebbe ist die Fahrrinne frei. Zeig mir den Passierschein, dann zeig ich dir den Weg."
+The pin holds. I can move the hand to low tide now.,The pin holds. I can move the hand to low tide now.,Der Stift hält. Jetzt kann ich den Zeiger auf Ebbe stellen.
+The tide clock is missing a short brass pin.,The tide clock is missing a short brass pin.,Der Gezeitenuhr fehlt ein kurzer Messingstift.
+A folded permit slid into the lower slot.,A folded permit slid into the lower slot.,Ein gefalteter Passierschein ist ins untere Fach gerutscht.
+The low-water dispatch has a little mechanical lock.,The low-water dispatch has a little mechanical lock.,Das Fach für die Ebbe-Post hat ein kleines mechanisches Schloss.
+Polly is carrying the entire crew's morale. Mostly in biscuit form.,Polly is carrying the entire crew's morale. Mostly in biscuit form.,Polly trägt die Moral der ganzen Mannschaft. Meistens in Zwiebackform.
+That goes back to the beach.,That goes back to the beach.,Da geht es zurück zum Strand.
+Nothing left that I'd admit to owning.,Nothing left that I'd admit to owning.,"Nichts mehr drin, das ich als mein Eigentum bezeichnen würde."
+One ship biscuit and a brass pin. Cargo secured.,One ship biscuit and a brass pin. Cargo secured.,Ein Schiffszwieback und ein Messingstift. Ladung gesichert.
+Latched from inside. The bell ought to wake someone.,Latched from inside. The bell ought to wake someone.,Von innen verriegelt. Die Glocke dürfte jemanden wecken.
+A rope loop. A simple solution almost never disappoints.,A rope loop. A simple solution almost never disappoints.,Eine Seilschlinge. Einfache Lösungen enttäuschen fast nie.
+"One channel permit, issued by the sea and filed by a clock.","One channel permit, issued by the sea and filed by a clock.",Ein Passierschein. Ausgestellt vom Meer und abgeheftet von einer Uhr.
+I prefer my fingers unpecked.,I prefer my fingers unpecked.,Ich mag meine Finger lieber ungepickt.
+The low-water slot is shut.,The low-water slot is shut.,Das Ebbe-Fach ist zu.
+I'll leave it where it is.,I'll leave it where it is.,Das lass ich lieber hier.
+It took the biscuit and left. My first successful negotiation.,It took the biscuit and left. My first successful negotiation.,Sie nimmt den Zwieback und zieht ab. Meine erste erfolgreiche Verhandlung.
+Three tugs? One will do. Come in before the tide changes again.,Three tugs? One will do. Come in before the tide changes again.,"Dreimal ziehen? Einmal reicht. Komm rein, bevor die Flut wieder dreht."
+It fits. Now I can pull the hand round to low tide.,It fits. Now I can pull the hand round to low tide.,Passt. Jetzt kann ich den Zeiger auf Ebbe ziehen.
+Keep the buoy on your right and follow the fireflies. Welcome to Duck Island.,Keep the buoy on your right and follow the fireflies. Welcome to Duck Island.,Lass die Boje rechts liegen und folge den Glühwürmchen. Willkommen auf Duck Island.
+"No, that doesn't seem to fit.","No, that doesn't seem to fit.",Das scheint hier nicht zu passen.
+Quack.,Quack.,Quak.
+"I can hear the tide thinking, at least.","I can hear the tide thinking, at least.",Ich höre wenigstens die Flut nachdenken.
+The hand clicks to low tide. Something moves in the cubby.,The hand clicks to low tide. Something moves in the cubby.,Der Zeiger rastet bei Ebbe ein. In den Postfächern rührt sich etwas.
+That won't move.,That won't move.,Das bewegt sich keinen Millimeter.
+There's nothing unusual about it.,There's nothing unusual about it.,Daran fällt mir nichts Besonderes auf.
+Harbor masts,Harbor masts,Hafenmasten
+Every mast has a pennant except the one I came in on. That one has a duck.,Every mast has a pennant except the one I came in on. That one has a duck.,An jedem Mast weht ein Wimpel. An meinem sitzt eine Ente.
+Cargo net,Cargo net,Ladenetz
+A net big enough for a barrel. I hope nobody uses it to fish for customers.,A net big enough for a barrel. I hope nobody uses it to fish for customers.,Ein Netz für ganze Fässer. Hoffentlich angelt hier niemand nach Kundschaft.
+Bakery window,Bakery window,Bäckereifenster
+One loaf is shaped like an anchor. I wonder how long you have to soak it.,One loaf is shaped like an anchor. I wonder how long you have to soak it.,Ein Brot in Ankerform. Wie lange man das wohl einweichen muss?
+Sailcloth,Sailcloth,Segeltuch
+Double-stitched sailcloth. My old repair was held together by a firm belief in knots.,Double-stitched sailcloth. My old repair was held together by a firm belief in knots.,Doppelt vernähtes Segeltuch. Mein altes Flickwerk hielt vor allem durch meinen Glauben an Knoten.
+Brass scales,Brass scales,Messingwaage
+Two brass pans. The one marked credit looks suspiciously light.,Two brass pans. The one marked credit looks suspiciously light.,Zwei Messingschalen. Die mit der Aufschrift Kredit sieht verdächtig leicht aus.
+Ship crest,Ship crest,Schiffswappen
+A ship on the crest. At least one vessel in this port is nailed down properly.,A ship on the crest. At least one vessel in this port is nailed down properly.,Ein Schiff auf dem Wappen. Immerhin ist ein Kahn in diesem Hafen ordentlich festgenagelt.
+Wall chart,Wall chart,Wandkarte
+"A reef shaped like a duck. For once, the cartographer has resisted drawing a monster.","A reef shaped like a duck. For once, the cartographer has resisted drawing a monster.",Ein Riff in Entenform. Diesmal hat sich der Kartenmacher das Seeungeheuer verkniffen.
+Chart drawers,Chart drawers,Kartenschubladen
+"Storms, shallows, and receipts. The receipts drawer is the one with the lock.","Storms, shallows, and receipts. The receipts drawer is the one with the lock.","Stürme, Untiefen und Rechnungen. Abgeschlossen ist nur die Schublade mit den Rechnungen."
+Globe,Globe,Globus
+Brick oven,Brick oven,Steinofen
+There is still a glow inside. It looks warmer than my last berth.,There is still a glow inside. It looks warmer than my last berth.,Drinnen glüht noch die Kohle. Sieht gemütlicher aus als meine letzte Koje.
+Flour sack,Flour sack,Mehlsack
+"If we shake that bag, the whole quay will think it is snowing.","If we shake that bag, the whole quay will think it is snowing.","Wenn ich den Sack schüttle, glaubt der ganze Kai, es würde schneien."
+Bread rack,Bread rack,Brotregal
+"Someone has sorted the loaves by size. At sea, we sorted biscuits by hardness.","Someone has sorted the loaves by size. At sea, we sorted biscuits by hardness.",Die Laibe sind nach Größe sortiert. Auf See haben wir den Zwieback nach Härte sortiert.
+Glass globes,Glass globes,Glaskugeln
+Spare glass globes. Polly is looking at them like eggs with a design flaw.,Spare glass globes. Polly is looking at them like eggs with a design flaw.,Glaskugeln als Ersatz. Polly betrachtet sie wie Eier mit einem Konstruktionsfehler.
+Hanging lantern,Hanging lantern,Hängelaterne
+A steady flame. Whoever made that lantern knows this harbor gets windy.,A steady flame. Whoever made that lantern knows this harbor gets windy.,"Die Flamme steht ganz ruhig. Wer die Laterne gebaut hat, kennt den Wind hier am Kai."
+Repair tools,Repair tools,Reparaturwerkzeug
+"Files and little pliers. Finally, tools that do not require a crew to lift.","Files and little pliers. Finally, tools that do not require a crew to lift.","Feilen und kleine Zangen. Endlich Werkzeug, für das ich keine Mannschaft brauche."
+We've got the towline order and the marked chart. Tell the keeper what we found.,We've got the towline order and the marked chart. Tell the keeper what we found.,Wir haben den Schleppseilauftrag und die markierte Karte. Erzähl dem Wärter davon.
+Try the chart shop. See where the towline order was sent.,Try the chart shop. See where the towline order was sent.,"Sieh im Kartenladen nach, wohin das Schleppseil bestellt wurde."
+Try the chandlery. Its towline order might tell us whose ship went there.,Try the chandlery. Its towline order might tell us whose ship went there.,"Schau beim Schiffsausrüster vorbei. Im Schleppseilauftrag steht vielleicht, welches Schiff dorthin gebracht wurde."
+Look at the rope spool in the chandlery and the chart table in the chart shop.,Look at the rope spool in the chandlery and the chart table in the chart shop.,Sieh dir die Seilrolle beim Schiffsausrüster und den Kartentisch im Kartenladen an.
+A towline order is tied to the spool. It names my ship and bears a seal with three drops.,A towline order is tied to the spool. It names my ship and bears a seal with three drops.,An der Seilrolle hängt ein Schleppseilauftrag. Darauf stehen mein Schiffsname und ein Siegel mit drei Tropfen.
+A route runs from the quay to an unnumbered dry dock. Three drops mark the end.,A route runs from the quay to an unnumbered dry dock. Three drops mark the end.,Eine Route führt vom Kai zu einem Trockendock ohne Nummer. Drei Tropfen markieren das Ziel.
+The towline order tells us which ship moved. The chart tells us where. Have a look at both.,The towline order tells us which ship moved. The chart tells us where. Have a look at both.,"Der Schleppseilauftrag verrät, welches Schiff bewegt wurde. Die Karte verrät, wohin. Sieh dir beides an."
+Three drops means Dock Three. That's where they took your ship. The yard opens at dawn.,Three drops means Dock Three. That's where they took your ship. The yard opens at dawn.,Drei Tropfen stehen für Dock Drei. Dorthin haben sie dein Schiff gebracht. Die Werft öffnet bei Sonnenaufgang.
+The keeper knows the quay. I should tell him what I found.,The keeper knows the quay. I should tell him what I found.,"Der Wärter kennt sich am Kai aus. Ich sollte ihm erzählen, was ich gefunden habe."
+The ship's trail,The ship's trail,Die Spur des Schiffs
+Towline order,Towline order,Schleppseilauftrag
+My ship's name. A seal with three drops.,My ship's name. A seal with three drops.,Mein Schiffsname. Ein Siegel mit drei Tropfen.
+Marked chart,Marked chart,Markierte Seekarte
+Three drops mark a dry dock.,Three drops mark a dry dock.,Drei Tropfen markieren ein Trockendock.
+Dock Three,Dock Three,Dock Drei
+The yard opens at dawn.,The yard opens at dawn.,Die Werft öffnet bei Sonnenaufgang.
+I should look for my ship at Lantern Quay.,I should look for my ship at Lantern Quay.,Ich sollte am Laternenkai nach meinem Schiff suchen.
+Close [Esc],Close [Esc],Schließen [Esc]
+Logbook [J],Logbook [J],Logbuch [J]
+Pick Up,Pick Up,Nimm
+Look At,Look At,Sieh an
+Talk To,Talk To,Rede mit
+Close,Close,Schließe
+Settings,Settings,Einstellungen
+History,History,Verlauf
+Save,Save,Speichern
+Load,Load,Laden
+Resume game,Resume game,Weiterspielen
+Quit game,Quit game,Spiel beenden
+cancel,cancel,abbrechen
+ok,ok,OK
+Are you sure you want to quit?,Are you sure you want to quit?,Willst du das Spiel wirklich beenden?
+Choose a slot to...,Choose a slot to...,Wähle einen Platz zum ...
+Nothing to show yet,Nothing to show yet,Noch nichts zu sehen
+Classic sentence,Classic sentence,Klassische Befehlszeile
+Polly,Polly,Polly
+to,to,an
+with,with,mit
+Game saved,Game saved,Spiel gespeichert
+Game loaded,Game loaded,Spiel geladen
+Ducks. Nothing but ducks. Not one parrot on the whole beach.,Ducks. Nothing but ducks. Not one parrot on the whole beach.,Enten. Nichts als Enten. Kein einziger Papagei am ganzen Strand.
+"You've got me, Polly.","You've got me, Polly.","Du hast doch mich, Polly."
+You don't even have feathers.,You don't even have feathers.,Du hast nicht mal Federn.
+"Someone has scratched a tiny parrot into the empty sea. No name, no bearings.","Someone has scratched a tiny parrot into the empty sea. No name, no bearings.","Da hat jemand einen winzigen Papagei ins leere Meer geritzt. Kein Name, kein Kurs."
+A parrot? Out there?,A parrot? Out there?,Ein Papagei? Da draußen?
+"It could just be a scratch, Polly.","It could just be a scratch, Polly.","Vielleicht ist es nur ein Kratzer, Polly."
+Scratches don't have beaks.,Scratches don't have beaks.,Kratzer haben keinen Schnabel.
+The scratched parrot is still the only thing out there.,The scratched parrot is still the only thing out there.,Der eingeritzte Papagei ist noch immer ganz allein da draußen.
+A tiny parrot in the middle of nowhere. That must be Parrot Island.,A tiny parrot in the middle of nowhere. That must be Parrot Island.,Ein winziger Papagei mitten im Nirgendwo. Das muss die Papageieninsel sein.
+Nowhere looks lovely.,Nowhere looks lovely.,Nirgendwo sieht schön aus.
+That's the first parrot I've seen here in thirty years.,That's the first parrot I've seen here in thirty years.,"Das ist der erste Papagei, den ich hier seit dreißig Jahren sehe."
+Here? So there are others somewhere else?,Here? So there are others somewhere else?,Hier? Dann gibt es woanders noch welche?
+Sailors tell of Parrot Island. So many parrots in the trees that you can't see the leaves. No chart shows it.,Sailors tell of Parrot Island. So many parrots in the trees that you can't see the leaves. No chart shows it.,"Seeleute erzählen von der Papageieninsel. Da sitzen so viele Papageien in den Bäumen, dass man die Blätter nicht sieht. Auf keiner Karte ist sie verzeichnet."
+Someone scratched a tiny parrot into the globe at the map shop.,Someone scratched a tiny parrot into the globe at the map shop.,In den Globus im Kartenladen hat jemand einen winzigen Papagei geritzt.
+No captain has ever found it. The old hands say only a parrot can.,No captain has ever found it. The old hands say only a parrot can.,"Kein Kapitän hat sie je gefunden. Die Alten sagen, das kann nur ein Papagei."
+Captain? I would like to go there. Very much.,Captain? I would like to go there. Very much.,Käpt'n? Da möchte ich hin. Unbedingt.
+"First we get our ship back, Polly. Then we look for your island.","First we get our ship back, Polly. Then we look for your island.","Erst holen wir unser Schiff zurück, Polly. Dann suchen wir deine Insel."
+Dock Three at dawn. And then Parrot Island!,Dock Three at dawn. And then Parrot Island!,Bei Sonnenaufgang Dock Drei. Und dann zur Papageieninsel!
+Parrot Island,Parrot Island,Die Papageieninsel
+"An island full of parrots, missing from every chart. Polly longs to go there.","An island full of parrots, missing from every chart. Polly longs to go there.","Eine Insel voller Papageien, auf keiner Karte verzeichnet. Polly sehnt sich dorthin."
+The gallows at dawn,The gallows at dawn,Der Galgen im Morgengrauen
+"At dawn, the harbor master puts a noose around the pirate's neck. Below the gallows lies her confiscated ship.","At dawn, the harbor master puts a noose around the pirate's neck. Below the gallows lies her confiscated ship.","Im Morgengrauen legt der Hafenmeister der Piratin die Schlinge um den Hals. Unter dem Galgen liegt ihr beschlagnahmtes Schiff."
+"The trapdoor is ready. Polly sits on the ship's loaded signal cannon. The harbor master's voice is all she needs to imitate.","The trapdoor is ready. Polly sits on the ship's loaded signal cannon. The harbor master's voice is all she needs to imitate.","Die Falltür ist bereit. Polly sitzt auf der geladenen Signalkanone des Schiffs. Sie muss nur die Stimme des Hafenmeisters nachahmen."
+"The harbor master raises his hand. One more breath before the trapdoor opens.","The harbor master raises his hand. One more breath before the trapdoor opens.","Der Hafenmeister hebt die Hand. Noch ein Atemzug, dann öffnet sich die Falltür."
+"Polly, give the order!","Polly, give the order!","Polly, gib den Befehl!"
+"Polly cries, 'Fire the dawn gun!' The harbor guard obeys. The cannonball smashes the gallows post.","Polly cries, 'Fire the dawn gun!' The harbor guard obeys. The cannonball smashes the gallows post.","Polly ruft: ‚Feuert die Morgenkanone!‘ Der Hafenwächter gehorcht. Die Kugel zerschmettert den Galgenpfosten."
+"The beam falls seaward. The noose goes slack; the pirate plunges into her own dinghy. The tide carries her to Duck Island's beach.","The beam falls seaward. The noose goes slack; the pirate plunges into her own dinghy. The tide carries her to Duck Island's beach.","Der Balken kippt zum Meer. Die Schlinge erschlafft; die Piratin stürzt in ihr eigenes Beiboot. Die Strömung trägt sie an den Strand von Duck Island."
+"Her ship is taken to Dock Three. Polly follows the dinghy ashore. Getting the ship back is their first job.","Her ship is taken to Dock Three. Polly follows the dinghy ashore. Getting the ship back is their first job.","Ihr Schiff wird nach Dock Drei gebracht. Polly folgt dem Beiboot an Land. Zuerst müssen sie das Schiff zurückholen."
+"I made land. The gallows is taking a more leisurely approach.","I made land. The gallows is taking a more leisurely approach.","Ich bin an Land. Der Galgen lässt sich etwas mehr Zeit."
+Captain ashore! Hangman still at sea!,Captain ashore! Hangman still at sea!,Kapitänin an Land! Henker noch auf See!

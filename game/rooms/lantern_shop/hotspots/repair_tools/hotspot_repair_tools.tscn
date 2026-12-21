@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://srvbse105jwx"]
+
+[ext_resource type="Script" path="res://game/rooms/lantern_shop/hotspots/repair_tools/hotspot_repair_tools.gd" id="1_a8nev"]
+
+[node name="RepairTools" type="Area2D" unique_id=848678836]
+script = ExtResource("1_a8nev")
+script_name = "RepairTools"
+description = "Repair Tools"
+cursor = 1
+interaction_polygon = PackedVector2Array(1230, 225, 1440, 225, 1440, 285, 1230, 285)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=1443131174]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

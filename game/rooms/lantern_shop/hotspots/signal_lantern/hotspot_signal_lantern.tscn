@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cdpt3noe6ecvx"]
+
+[ext_resource type="Script" path="res://game/rooms/lantern_shop/hotspots/signal_lantern/hotspot_signal_lantern.gd" id="1_7elyp"]
+
+[node name="SignalLantern" type="Area2D" unique_id=1474728882]
+script = ExtResource("1_7elyp")
+script_name = "SignalLantern"
+description = "Signal Lantern"
+cursor = 1
+interaction_polygon = PackedVector2Array(1110, 290, 1300, 290, 1300, 480, 1110, 480)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=2081064443]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

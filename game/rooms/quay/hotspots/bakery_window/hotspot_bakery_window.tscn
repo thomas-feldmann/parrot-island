@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bwv15i4ruq313"]
+
+[ext_resource type="Script" path="res://game/rooms/quay/hotspots/bakery_window/hotspot_bakery_window.gd" id="1_5wymk"]
+
+[node name="BakeryWindow" type="Area2D" unique_id=1703394006]
+script = ExtResource("1_5wymk")
+script_name = "BakeryWindow"
+description = "Bakery Window"
+cursor = 1
+interaction_polygon = PackedVector2Array(1240, 390, 1460, 390, 1460, 610, 1240, 610)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=331358635]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

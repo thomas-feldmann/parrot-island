@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://crqdyiu3eed67"]
+
+[ext_resource type="Script" path="res://game/rooms/bakery/hotspots/bread_counter/hotspot_bread_counter.gd" id="1_cdghq"]
+
+[node name="BreadCounter" type="Area2D" unique_id=1689298774]
+script = ExtResource("1_cdghq")
+script_name = "BreadCounter"
+description = "Bread Counter"
+cursor = 1
+interaction_polygon = PackedVector2Array(1070, 385, 1710, 385, 1710, 520, 1070, 520)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=1655174417]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

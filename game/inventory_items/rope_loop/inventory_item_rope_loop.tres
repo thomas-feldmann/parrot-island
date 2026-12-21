@@ -1,0 +1,9 @@
+[gd_resource type="Resource" format=3 uid="uid://h7wdpr4xleqx"]
+
+[ext_resource type="Script" path="res://game/inventory_items/rope_loop/inventory_item_rope_loop_state.gd" id="1_30twb"]
+
+[resource]
+resource_name = "RopeLoop"
+script = ExtResource("1_30twb")
+script_name = "RopeLoop"
+scene = "res://game/inventory_items/rope_loop/inventory_item_rope_loop.tscn"

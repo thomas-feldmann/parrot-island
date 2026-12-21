@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cp1sk8oegbl5v"]
+
+[ext_resource type="Script" path="res://game/rooms/map_shop/hotspots/globe/hotspot_globe.gd" id="1_kvx24"]
+
+[node name="Globe" type="Area2D" unique_id=1982078682]
+script = ExtResource("1_kvx24")
+script_name = "Globe"
+description = "Globe"
+cursor = 1
+interaction_polygon = PackedVector2Array(530, 245, 635, 245, 635, 390, 530, 390)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=836477383]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

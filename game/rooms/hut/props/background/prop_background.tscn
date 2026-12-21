@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://cnus5cu7ceu3a"]
+
+[ext_resource type="Script" path="res://game/rooms/hut/props/background/prop_background.gd" id="1_26ggf"]
+
+[node name="Background" type="Area2D" unique_id=630573086]
+z_index = -1
+input_pickable = false
+script = ExtResource("1_26ggf")
+script_name = "Background"
+description = "Background"
+clickable = false
+baseline = -600
+cursor = 1
+interaction_polygon = PackedVector2Array()
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1530625537]
+texture_filter = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1417708741]
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=766367699]
+visible = false
+modulate = Color(1, 1, 0, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)
+
+[node name="ObstaclePolygon" type="NavigationObstacle2D" parent="." unique_id=1655690191]
+visible = false
+affect_navigation_mesh = true
+carve_navigation_mesh = true

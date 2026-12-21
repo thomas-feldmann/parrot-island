@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://bvj6fx3ux00l5"]
+
+[ext_resource type="Script" path="res://game/rooms/bakery/room_bakery.gd" id="1_tfcd8"]
+[ext_resource type="PackedScene" uid="uid://ba6it8ihvs5pv" path="res://game/rooms/bakery/walkable_areas/floor/walkable_area_floor.tscn" id="2_twnxf"]
+[ext_resource type="PackedScene" uid="uid://c5s4imyw08rid" path="res://game/rooms/bakery/props/background/prop_background.tscn" id="3_l441y"]
+[ext_resource type="Texture2D" uid="uid://canrhun7afun4" path="res://bilder/baeckerei.png" id="4_1qs7v"]
+[ext_resource type="PackedScene" uid="uid://djodc21pkxtbm" path="res://game/rooms/bakery/hotspots/exit/hotspot_exit.tscn" id="5_tit5t"]
+[ext_resource type="PackedScene" uid="uid://crqdyiu3eed67" path="res://game/rooms/bakery/hotspots/bread_counter/hotspot_bread_counter.tscn" id="6_jmlnw"]
+[ext_resource type="PackedScene" uid="uid://n8pqyyw2adaj" path="res://game/rooms/bakery/hotspots/brick_oven/hotspot_brick_oven.tscn" id="7_fehea"]
+[ext_resource type="PackedScene" uid="uid://ckf7ce6ep1o0x" path="res://game/rooms/bakery/hotspots/flour_sack/hotspot_flour_sack.tscn" id="8_0tvuv"]
+[ext_resource type="PackedScene" uid="uid://dn6y1xvv16evl" path="res://game/rooms/bakery/hotspots/bread_rack/hotspot_bread_rack.tscn" id="9_jrijx"]
+
+[node name="RoomBakery" type="Node2D" unique_id=1412855005]
+script = ExtResource("1_tfcd8")
+script_name = "Bakery"
+width = 1920
+height = 1200
+
+[node name="WalkableAreas" type="Node2D" parent="." unique_id=1157734981]
+
+[node name="Floor" parent="WalkableAreas" unique_id=2070876350 instance=ExtResource("2_twnxf")]
+interaction_polygon = Array[PackedVector2Array]([PackedVector2Array(200, 745, 1880, 735, 1880, 890, 60, 890)])
+
+[node name="Props" type="Node2D" parent="." unique_id=1593633239]
+
+[node name="Background" parent="Props" unique_id=1301611561 instance=ExtResource("3_l441y")]
+position = Vector2(960, 450)
+texture = ExtResource("4_1qs7v")
+
+[node name="Hotspots" type="Node2D" parent="." unique_id=286719906]
+
+[node name="Exit" parent="Hotspots" unique_id=695356186 instance=ExtResource("5_tit5t")]
+description = "Back to Lantern Quay"
+walk_to_point = Vector2(250, 770)
+look_at_point = Vector2(195, 415)
+
+[node name="BreadCounter" parent="Hotspots" unique_id=1689298774 instance=ExtResource("6_jmlnw")]
+description = "Bread counter"
+walk_to_point = Vector2(1250, 775)
+look_at_point = Vector2(1390, 452.5)
+
+[node name="BrickOven" parent="Hotspots" unique_id=1242227970 instance=ExtResource("7_fehea")]
+description = "Brick oven"
+walk_to_point = Vector2(1450, 775)
+look_at_point = Vector2(1448, 256)
+
+[node name="FlourSack" parent="Hotspots" unique_id=196290361 instance=ExtResource("8_0tvuv")]
+description = "Flour sack"
+walk_to_point = Vector2(690, 780)
+look_at_point = Vector2(682.5, 402.5)
+
+[node name="BreadRack" parent="Hotspots" unique_id=1751895399 instance=ExtResource("9_jrijx")]
+description = "Bread rack"
+walk_to_point = Vector2(900, 775)
+look_at_point = Vector2(900, 340)
+
+[node name="Regions" type="Node2D" parent="." unique_id=1663074275]
+
+[node name="Markers" type="Node2D" parent="." unique_id=1746350755]
+
+[node name="Characters" type="Node2D" parent="." unique_id=1276144518]

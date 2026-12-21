@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://dkmwlw21neu68"]
+
+[ext_resource type="Script" path="res://game/rooms/hut/room_hut.gd" id="1_ukmd1"]
+[ext_resource type="PackedScene" uid="uid://f44oyshb4ui7" path="res://game/rooms/hut/walkable_areas/floor/walkable_area_floor.tscn" id="2_ymn2j"]
+[ext_resource type="PackedScene" uid="uid://cnus5cu7ceu3a" path="res://game/rooms/hut/props/background/prop_background.tscn" id="3_evudv"]
+[ext_resource type="Texture2D" uid="uid://byy3rbheoekc0" path="res://bilder/wachhuette.png" id="4_a0yce"]
+[ext_resource type="PackedScene" uid="uid://bmb60lkf7tvi" path="res://game/rooms/hut/hotspots/beach_door/hotspot_beach_door.tscn" id="5_60n80"]
+[ext_resource type="PackedScene" uid="uid://bhxsvka10aaob" path="res://game/rooms/hut/hotspots/desk/hotspot_desk.tscn" id="6_050l5"]
+[ext_resource type="PackedScene" uid="uid://bn3jchf8kw3kd" path="res://game/rooms/hut/hotspots/tide_clock/hotspot_tide_clock.tscn" id="7_3wvef"]
+[ext_resource type="PackedScene" uid="uid://b3nmv7vbpx80n" path="res://game/rooms/hut/hotspots/cubby/hotspot_cubby.tscn" id="8_w621t"]
+[ext_resource type="PackedScene" uid="uid://ct6cw3tp1233q" path="res://game/characters/keeper/character_keeper.tscn" id="9_o5uu4"]
+
+[node name="RoomHut" type="Node2D" unique_id=721932511]
+script = ExtResource("1_ukmd1")
+script_name = "Hut"
+width = 1920
+height = 1200
+
+[node name="WalkableAreas" type="Node2D" parent="." unique_id=1566420251]
+
+[node name="Floor" parent="WalkableAreas" unique_id=264062239 instance=ExtResource("2_ymn2j")]
+interaction_polygon = Array[PackedVector2Array]([PackedVector2Array(60, 830, 1860, 830, 1870, 892, 40, 892)])
+
+[node name="Props" type="Node2D" parent="." unique_id=1103407152]
+
+[node name="Background" parent="Props" unique_id=630573086 instance=ExtResource("3_evudv")]
+position = Vector2(960, 450)
+texture = ExtResource("4_a0yce")
+
+[node name="Hotspots" type="Node2D" parent="." unique_id=78128639]
+
+[node name="BeachDoor" parent="Hotspots" unique_id=1576895796 instance=ExtResource("5_60n80")]
+description = "Beach door"
+walk_to_point = Vector2(264, 845)
+look_at_point = Vector2(252, 390)
+
+[node name="Desk" parent="Hotspots" unique_id=683267082 instance=ExtResource("6_050l5")]
+description = "Watchman's desk"
+walk_to_point = Vector2(900, 862)
+look_at_point = Vector2(865, 565)
+
+[node name="TideClock" parent="Hotspots" unique_id=308322424 instance=ExtResource("7_3wvef")]
+description = "Tide clock"
+walk_to_point = Vector2(1150, 850)
+look_at_point = Vector2(1155, 187.5)
+
+[node name="Cubby" parent="Hotspots" unique_id=504736226 instance=ExtResource("8_w621t")]
+description = "Dispatch cubby"
+walk_to_point = Vector2(1600, 850)
+look_at_point = Vector2(1620, 285)
+
+[node name="Regions" type="Node2D" parent="." unique_id=1024078251]
+
+[node name="Markers" type="Node2D" parent="." unique_id=1927763491]
+
+[node name="Characters" type="Node2D" parent="." unique_id=391257153]
+
+[node name="CharacterKeeper" parent="Characters" unique_id=1290625063 instance=ExtResource("9_o5uu4")]
+position = Vector2(760, 560)

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://byobf44dk5kfp"]
+
+[ext_resource type="Script" path="res://game/rooms/quay/hotspots/map_shop_door/hotspot_map_shop_door.gd" id="1_ler6l"]
+
+[node name="MapShopDoor" type="Area2D" unique_id=85057542]
+script = ExtResource("1_ler6l")
+script_name = "MapShopDoor"
+description = "Map Shop Door"
+cursor = 1
+interaction_polygon = PackedVector2Array(650, 290, 780, 290, 780, 735, 650, 735)
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=895433824]
+visible = false
+modulate = Color(1, 0, 1, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)

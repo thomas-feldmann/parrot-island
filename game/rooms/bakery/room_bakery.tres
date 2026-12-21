@@ -1,0 +1,9 @@
+[gd_resource type="Resource" format=3 uid="uid://bimmlr42jnjot"]
+
+[ext_resource type="Script" path="res://game/rooms/bakery/room_bakery_state.gd" id="1_bc425"]
+
+[resource]
+resource_name = "Bakery"
+script = ExtResource("1_bc425")
+script_name = "Bakery"
+scene = "res://game/rooms/bakery/room_bakery.tscn"

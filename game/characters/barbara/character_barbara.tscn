@@ -1,0 +1,105 @@
+[gd_scene format=3 uid="uid://f2fe7y44wygv"]
+
+[ext_resource type="Script" path="res://game/characters/barbara/character_barbara.gd" id="1_h4nch"]
+[ext_resource type="Texture2D" uid="uid://d2d4ykqsqc1p2" path="res://bilder/barbara.png" id="2_46pxs"]
+
+[sub_resource type="Animation" id="Animation_8547m"]
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [7]
+}
+
+[sub_resource type="Animation" id="Animation_tah70"]
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_8rqhy"]
+length = 0.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [6, 8]
+}
+
+[sub_resource type="Animation" id="Animation_d8ior"]
+length = 0.52
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.13, 0.26, 0.39),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [1, 2, 3, 4]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_toqo6"]
+_data = {
+&"grab": SubResource("Animation_8547m"),
+&"idle": SubResource("Animation_tah70"),
+&"talk": SubResource("Animation_8rqhy"),
+&"walk": SubResource("Animation_d8ior")
+}
+
+[node name="CharacterBarbara" type="Area2D" unique_id=1542659726]
+script = ExtResource("1_h4nch")
+text_color = Color(1, 0.94, 0.72, 1)
+flips_when = 2
+walk_speed = 420.0
+dialog_pos = Vector2(0, -250)
+script_name = "Barbara"
+description = "Polly"
+cursor = 8
+interaction_polygon = PackedVector2Array(-60, -225, 60, -225, 60, -125, -60, -125)
+
+[node name="ScalingPolygon" type="CollisionPolygon2D" parent="." unique_id=688103507]
+polygon = PackedVector2Array(0, 0, 0, 0, 0, 0, 0, 0)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=997374998]
+libraries/ = SubResource("AnimationLibrary_toqo6")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1888381651]
+position = Vector2(0, -123)
+texture = ExtResource("2_46pxs")
+hframes = 9
+
+[node name="InteractionPolygon" type="CollisionPolygon2D" parent="." unique_id=1841811894]
+visible = false
+polygon = PackedVector2Array(-10, -10, 10, -10, 10, 10, -10, 10)
+
+[node name="ObstaclePolygon" type="NavigationObstacle2D" parent="." unique_id=1025640663]
+visible = false
+affect_navigation_mesh = true
+carve_navigation_mesh = true
